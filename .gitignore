@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+Releases/
+installer/
+__pycache__/
+*.spec
+*.pyc
+*.log
